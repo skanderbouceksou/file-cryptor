@@ -1,0 +1,19 @@
+{
+  "name": "file-cryptor",
+  "version": "1.0.0",
+  "description": "Streaming CLI file and directory encryption tool using AES-256-GCM, scrypt, and AAD",
+  "type": "module",
+  "main": "cryptor.mjs",
+  "bin": {
+    "cryptor": "./cryptor.mjs"
+  },
+  "scripts": {
+    "help": "node ./cryptor.mjs --help",
+    "check": "node --check ./cryptor.mjs",
+    "check:all": "node --check ./cryptor.mjs ./src/crypto-core.mjs ./src/file-ops.mjs ./src/cli.mjs ./test.mjs",
+    "test": "node --test ./test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
